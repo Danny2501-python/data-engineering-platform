@@ -1,5 +1,7 @@
 # End-to-End Data Engineering Pipeline
 
+![Isometric data pipeline with layered storage and analytics outputs](assets/project-cover.webp)
+
 An end-to-end data engineering project that ingests transactional data from Neon PostgreSQL, stores Bronze-layer snapshots in Parquet, loads data into a warehouse, transforms it with dbt, and orchestrates the workflow using Apache Airflow.
 
 ## Project Overview
